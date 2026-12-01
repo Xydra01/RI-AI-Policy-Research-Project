@@ -1,8 +1,10 @@
 /**
- * Shared Navigation & UI Helpers
+ * Shared Navigation, Scroll Reveal & UI Helpers
  */
 document.addEventListener("DOMContentLoaded", () => {
     const currentFile = window.location.pathname.split("/").pop() || "index.html";
+
+    // Top desktop/tablet navbar active link
     document.querySelectorAll(".navbar-editorial .nav-link").forEach((link) => {
         const href = link.getAttribute("href");
         if (href === currentFile) {
@@ -13,7 +15,80 @@ document.addEventListener("DOMContentLoaded", () => {
             link.removeAttribute("aria-current");
         }
     });
+
+    // Inject sticky mobile bottom navigation bar (eliminates hamburger menu friction)
+    injectMobileBottomNav(currentFile);
+
+    // Smooth scroll-triggered fade-in animations
+    initScrollReveal();
 });
+
+function injectMobileBottomNav(currentFile) {
+    if (document.querySelector(".mobile-bottom-nav")) return;
+
+    const nav = document.createElement("nav");
+    nav.className = "mobile-bottom-nav d-flex d-lg-none fixed-bottom";
+    nav.setAttribute("aria-label", "Mobile Quick Navigation");
+
+    const items = [
+        {
+            href: "index.html",
+            label: "Home",
+            icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>`
+        },
+        {
+            href: "research.html",
+            label: "Findings",
+            icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>`
+        },
+        {
+            href: "cypher.html",
+            label: "CYPHER",
+            icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg>`
+        },
+        {
+            href: "survey.html",
+            label: "Survey",
+            icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>`
+        },
+        {
+            href: "results.html",
+            label: "Results",
+            icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>`
+        }
+    ];
+
+    nav.innerHTML = items.map((item) => {
+        const isActive = item.href === currentFile ? "active" : "";
+        return `<a href="${item.href}" class="mobile-nav-item ${isActive}">${item.icon}<span>${item.label}</span></a>`;
+    }).join("");
+
+    document.body.appendChild(nav);
+}
+
+function initScrollReveal() {
+    const targets = document.querySelectorAll(".reveal-on-scroll");
+    if (!targets.length) return;
+
+    if (!("IntersectionObserver" in window)) {
+        targets.forEach((el) => el.classList.add("is-visible"));
+        return;
+    }
+
+    const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                obs.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.08,
+        rootMargin: "0px 0px -24px 0px"
+    });
+
+    targets.forEach((el) => observer.observe(el));
+}
 
 function escapeHtml(text) {
     return String(text ?? "")
