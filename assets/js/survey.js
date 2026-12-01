@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Streamlined 6-Question Anonymous In-Class Survey
  * Persists to Google Sheets (via Google Apps Script Web App) when configured,
  * or falls back to local browser storage for offline testing.
@@ -18,7 +18,7 @@ const SURVEY_QUESTIONS = [
     {
         id: 'q2',
         number: 2,
-        title: 'Reflecting on High School (Grades 9–12), how did your school handle generative AI?',
+        title: 'Reflecting on High School (Grades 9-12), how did your school handle generative AI?',
         options: [
             'Strictly blocked on school Wi-Fi/devices with disciplinary warnings',
             'Allowed only when directed by a teacher with disclosure',
@@ -51,7 +51,7 @@ const SURVEY_QUESTIONS = [
     {
         id: 'q5',
         number: 5,
-        title: 'How clear are AI expectations across your current college syllabi (including A0–A5 disclosure)?',
+        title: 'How clear are AI expectations across your current college syllabi (including A0-A5 disclosure)?',
         options: [
             'Clear and consistent across most of my classes',
             'Varies significantly from professor to professor',
@@ -64,7 +64,7 @@ const SURVEY_QUESTIONS = [
         number: 6,
         title: 'How have school AI policies or AI detectors affected your learning habits?',
         options: [
-            'Clear rules and disclosure (like A0–A5) help me learn more effectively',
+            'Clear rules and disclosure (like A0-A5) help me learn more effectively',
             'I worry about false-positive accusations from AI detectors',
             'Unclear or strict bans push students to hide AI use without guidance',
             'Policies have had little or no effect on my learning'
