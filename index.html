@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,225 +8,223 @@
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="assets/css/styles.css">
 </head>
-
 <body class="d-flex flex-column min-vh-100">
 
     <nav class="navbar navbar-expand-lg navbar-dark navbar-editorial sticky-top" aria-label="Primary Navigation">
-        <div class="container">
-            <a class="navbar-brand" href="index.html">WRT 106 | Group 15 Research</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
-                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="mainNav">
-                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-1 pt-2 pt-lg-0">
-                    <li class="nav-item"><a class="nav-link active" href="index.html">Overview</a></li>
-                    <li class="nav-item"><a class="nav-link" href="research.html">Findings</a></li>
-                    <li class="nav-item"><a class="nav-link" href="methodology.html">Rubric &amp; Design</a></li>
-                    <li class="nav-item"><a class="nav-link" href="cypher.html">URI CYPHER</a></li>
-                    <li class="nav-item"><a class="nav-link" href="bibliography.html">Bibliography</a></li>
-                    <li class="nav-item"><a class="nav-link" href="survey.html">Survey</a></li>
-                    <li class="nav-item"><a class="nav-link" href="results.html">Results</a></li>
-                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
-                </ul>
+            <div class="container editorial-container">
+                <a class="navbar-brand" href="index.html">WRT 106 | Group 15 Research</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="mainNav">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-1 pt-2 pt-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="index.html">Overview</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">Research</a>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li>
+                                        <h6 class="dropdown-header">Policy &amp; Studies</h6>
+                                    </li>
+                                    <li><a class="dropdown-item" href="research.html">Research Findings</a></li>
+                                    <li><a class="dropdown-item" href="methodology.html">Rubric &amp; Design</a></li>
+                                    <li><a class="dropdown-item" href="cypher.html">URI CYPHER (A0-A5)</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li>
+                                        <h6 class="dropdown-header">Sources</h6>
+                                    </li>
+                                    <li><a class="dropdown-item" href="bibliography.html">Annotated Bibliography
+                                            (14)</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">Class Survey</a>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li>
+                                        <h6 class="dropdown-header">Primary Data</h6>
+                                    </li>
+                                    <li><a class="dropdown-item" href="survey.html">Take Anonymous Survey</a></li>
+                                    <li><a class="dropdown-item" href="results.html">Live Class Results</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="about.html">About Us</a>
+                            </li>
+                        </ul>
+                    </div>
             </div>
-        </div>
     </nav>
 
+    <header class="editorial-hero">
+        <div class="container editorial-container">
+            <p class="text-uppercase small fw-semibold mb-2" style="color: #fbbf24; letter-spacing: 0.06em;">
+                WRT 106, Group 15 | Eric Lewis, Kyla Krulewitz &amp; Samuel Rebuck
+            </p>
+            <h1 class="hero-title mb-3">
+                Artificial Intelligence Governance in Rhode Island Education: Grades 9-16
+            </h1>
+            <p class="lead fs-6 mb-4 text-light opacity-75">
+                How the policy gap between Rhode Island high schools and colleges affects student preparedness,
+                learning, and academic integrity.
+            </p>
+            <div class="d-flex flex-column flex-sm-row flex-wrap gap-2">
+                <a href="research.html" class="btn btn-teal fw-semibold px-4 py-2">Start Reading: Findings &rarr;</a>
+                <a href="survey.html" class="btn btn-light fw-semibold px-4 py-2">Take Anonymous Survey</a>
+            </div>
+        </div>
+    </header>
+
     <main class="flex-grow-1">
-        <!-- Streamlined Editorial Hero -->
-        <header class="editorial-hero">
-            <div class="container">
-                        <div class="editorial-container">
-                            <p class="text-uppercase small fw-semibold mb-2"
-                                style="color: #fbbf24; letter-spacing: 0.06em;">
-                                WRT 106, Group 15 | Eric Lewis, Kyla Krulewitz &amp; Samuel Rebuck
-                            </p>
-                            <h1 class="hero-title mb-3">
-                                Artificial Intelligence Governance in Rhode Island Education: Grades 9-16
-                            </h1>
-                            <p class="lead fs-6 mb-4 text-light opacity-75">
-                                How the policy gap between Rhode Island high schools and colleges affects student
-                                preparedness, learning, and academic integrity.
-                            </p>
-                            <div class="d-flex flex-column flex-sm-row flex-wrap gap-2">
-                                <a href="research.html" class="btn btn-teal fw-semibold px-4 py-2">Start Reading:
-                                    Findings &rarr;</a>
-                                <a href="survey.html" class="btn btn-light fw-semibold px-4 py-2">Take Anonymous
-                                    Survey</a>
+                        <div class="container editorial-container py-5">
+
+                            <!-- Prominent Main Claim / Central Thesis -->
+                            <section class="section-spacer reveal-on-scroll" aria-labelledby="main-claim-heading">
+                                <div class="thesis-callout">
+                                    <div class="thesis-kicker mb-2">Central Research Claim</div>
+                                    <h2 id="main-claim-heading" class="section-title mb-3">
+                                        High School AI Bans Leave Students Unprepared for College Expectations
+                                    </h2>
+                                    <p class="mb-3 text-secondary">
+                                        Because the Rhode Island Department of Education's (RIDE) August 2025 AI
+                                        guidance is non-binding, many public high schools default to blanket bans, Wi-Fi
+                                        blocks, and unreliable AI detectors, treating generative AI solely as a
+                                        plagiarism threat.
+                                    </p>
+                                    <p class="mb-0 fw-semibold text-dark">
+                                        Our core argument: Blanket prohibitions in Grades 9-12 do not stop student AI
+                                        use; they drive it underground without instruction. As a result, students enter
+                                        college (where faculty set course-by-course rules and systems like URI CYPHER
+                                        A0-A5 expect transparent self-disclosure) without the verification skills or
+                                        policy readiness needed to succeed.
+                                    </p>
+                                </div>
+                            </section>
+
+                            <!-- Key Empirical Benchmarks -->
+                            <section class="section-spacer reveal-on-scroll" aria-labelledby="benchmarks-heading">
+                                <h2 id="benchmarks-heading" class="section-title mb-2">Key Numbers at a Glance</h2>
+                                <p class="text-secondary mb-4">Four data points that capture the gap between student AI
+                                    use and school policy.</p>
+                                <div class="row row-cols-1 row-cols-md-2 g-4">
+                                    <div class="col">
+                                        <div class="stat-box h-100">
+                                            <div class="text-uppercase small text-secondary fw-semibold mb-1">RI
+                                                Readiness Gap</div>
+                                            <div class="stat-value mb-2">20% vs. 6%</div>
+                                            <div class="small text-secondary">
+                                                <strong>20%</strong> of RI students use AI for schoolwork compared to
+                                                only <strong>6%</strong> of educators professionally (RIDE, 2025).
+                                            </div>
+                                        </div>
+                                    </div>
+        <div class="col">
+            <div class="stat-box h-100">
+                <div class="text-uppercase small text-secondary fw-semibold mb-1">College AI Adoption</div>
+                <div class="stat-value mb-2">92% / 88%</div>
+                <div class="small text-secondary">
+                    <strong>92%</strong> of undergrads use AI overall and <strong>88%</strong> for assessments, yet only
+                    36% feel encouraged (Freeman / HEPI, 2025).
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="stat-box h-100">
+                <div class="text-uppercase small text-secondary fw-semibold mb-1">Detector Reliance</div>
+                <div class="stat-value mb-2">68% / 64%</div>
+                <div class="small text-secondary">
+                    <strong>68%</strong> of teachers use unreliable AI detectors; AI-related discipline rose from
+                    <strong>48% to 64%</strong> (CDT, 2024).
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="stat-box h-100">
+                <div class="text-uppercase small text-secondary fw-semibold mb-1">Policy Explicitness</div>
+                <div class="stat-value mb-2">0 of 142</div>
+                <div class="small text-secondary">
+                    Universities that had formally updated core integrity policies when ChatGPT rolled out (Perkins
+                    &amp; Roe, 2024).
+                </div>
+            </div>
+        </div>
+        </div>
+        </section>
+
+                <!-- The 9-16 Pipeline Divide -->
+                <section class="section-spacer reveal-on-scroll" aria-labelledby="divide-heading">
+                    <h2 id="divide-heading" class="section-title mb-3">High School vs. College: The Policy Divide</h2>
+                    <div class="d-flex flex-column gap-4">
+                        <div class="card card-editorial">
+                            <div class="card-header d-flex justify-content-between align-items-center">
+                                <span>Grades 9-12: Secondary Containment</span>
+                                <span class="badge badge-terracotta">High School</span>
+                            </div>
+                            <div class="card-body small text-secondary">
+                                <ul class="mb-0 ps-3">
+                                    <li class="mb-2"><strong>Non-Binding Guidance:</strong> RIDE (2025) advises against
+                                        bans, but local control leaves 36 districts with uneven rules.</li>
+                                    <li class="mb-2"><strong>Surveillance Climate:</strong> 78% of RI educators express
+                                        misconduct concern; reliance on AI detectors risks false positives.</li>
+                                    <li><strong>Hidden Use:</strong> Students turn to commercial LLMs in secret without
+                                        training in prompt refinement or source verification.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="card card-editorial">
+                            <div class="card-header d-flex justify-content-between align-items-center">
+                                <span>Grades 13-16: Postsecondary Fluency</span>
+                                <span class="badge badge-teal">College</span>
+                            </div>
+                            <div class="card-body small text-secondary">
+                                <ul class="mb-0 ps-3">
+                                    <li class="mb-2"><strong>Course-Level Autonomy:</strong> At URI, faculty choose
+                                        between <em>AI Not Permitted</em>, <em>AI Optional</em>, or <em>AI Required</em>
+                                        per syllabus.</li>
+                                    <li class="mb-2"><strong>Granular Self-Disclosure:</strong> URI CYPHER AI Marking
+                                        (A0-A5) replaces detectors with transparent project-stage reporting.</li>
+                                    <li><strong>Process Over Product:</strong> Success depends on governance readiness
+                                        and critical verification, not blanket avoidance (Li &amp; Rong, 2026).</li>
+                                </ul>
                             </div>
                         </div>
                     </div>
-        </header>
-
-        <div class="container py-5">
-            <div class="editorial-container">
-
-                                    <!-- Prominent Main Claim / Central Thesis -->
-                                    <section class="section-spacer reveal-on-scroll"
-                                        aria-labelledby="main-claim-heading">
-                                        <div class="thesis-callout">
-                                            <div class="thesis-kicker mb-2">Central Research Claim</div>
-                                            <h2 id="main-claim-heading" class="section-title mb-3">
-                                                High School AI Bans Leave Students Unprepared for College Expectations
-                                            </h2>
-                                            <p class="mb-3 text-secondary">
-                                                Because the Rhode Island Department of Education's (RIDE) August 2025 AI
-                                                guidance is non-binding, many public high schools default to blanket
-                                                bans, Wi-Fi blocks, and unreliable AI detectors, treating generative AI
-                                                solely as a plagiarism threat.
-                                            </p>
-                                            <p class="mb-0 fw-semibold text-dark">
-                                                Our core argument: Blanket prohibitions in Grades 9-12 do not stop
-                                                student AI use; they drive it underground without instruction. As a
-                                                result, students enter college (where faculty set course-by-course rules
-                                                and systems like URI CYPHER A0-A5 expect transparent self-disclosure)
-                                                without the verification skills or policy readiness needed to succeed.
-                                            </p>
-                                        </div>
-                                    </section>
-
-                                    <!-- Key Empirical Benchmarks (2x2 spacious grid instead of cramped 4-across) -->
-                                    <section class="section-spacer reveal-on-scroll"
-                                        aria-labelledby="benchmarks-heading">
-                                        <h2 id="benchmarks-heading" class="section-title mb-2">Key Numbers at a Glance
-                                        </h2>
-                                        <p class="text-secondary mb-4">Four data points that capture the gap between
-                                            student AI use and school policy.</p>
-                                        <div class="row row-cols-1 row-cols-md-2 g-4">
-                                            <div class="col">
-                                                <div class="stat-box h-100">
-                                                    <div class="text-uppercase small text-secondary fw-semibold mb-1">RI
-                                                        Readiness Gap</div>
-                                                    <div class="stat-value mb-2">20% vs. 6%</div>
-                                                    <div class="small text-secondary">
-                                                        <strong>20%</strong> of RI students use AI for schoolwork
-                                                        compared to only <strong>6%</strong> of educators professionally
-                                                        (RIDE, 2025).
-                                                    </div>
-                                                </div>
-                                            </div>
-                                                    <div class="col">
-                                                        <div class="stat-box h-100">
-                                                            <div
-                                                                class="text-uppercase small text-secondary fw-semibold mb-1">
-                                                                College AI Adoption</div>
-                                                            <div class="stat-value mb-2">92% / 88%</div>
-                                                            <div class="small text-secondary">
-                                                                <strong>92%</strong> of undergrads use AI overall and
-                                                                <strong>88%</strong> for assessments, yet only 36% feel
-                                                                encouraged (Freeman / HEPI, 2025).
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                            <div class="col">
-                                                                <div class="stat-box h-100">
-                                                                    <div
-                                                                        class="text-uppercase small text-secondary fw-semibold mb-1">
-                                                                        Detector Reliance</div>
-                                                                    <div class="stat-value mb-2">68% / 64%</div>
-                                                                    <div class="small text-secondary">
-                                                                        <strong>68%</strong> of teachers use unreliable
-                                                                        AI detectors; AI-related discipline rose from
-                                                                        <strong>48% to 64%</strong> (CDT, 2024).
-                                                                    </div>
-                                                                </div>
-                                                            </div>
-                                                                    <div class="col">
-                                                                        <div class="stat-box h-100">
-                                                                            <div
-                                                                                class="text-uppercase small text-secondary fw-semibold mb-1">
-                                                                                Policy Explicitness</div>
-                                                                            <div class="stat-value mb-2">0 of 142</div>
-                                                                            <div class="small text-secondary">
-                                                                                Universities that had formally updated
-                                                                                core integrity policies when ChatGPT
-                                                                                rolled out (Perkins &amp; Roe, 2024).
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                </div>
                 </section>
 
-                                <!-- The 9-16 Pipeline Divide -->
-                                <section class="section-spacer reveal-on-scroll" aria-labelledby="divide-heading">
-                                    <h2 id="divide-heading" class="section-title mb-3">High School vs. College: The
-                                        Policy Divide</h2>
-                                    <div class="d-flex flex-column gap-4">
-                                        <div class="card card-editorial">
-                                            <div class="card-header d-flex justify-content-between align-items-center">
-                                                <span>Grades 9-12: Secondary Containment</span>
-                                                <span class="badge badge-terracotta">High School</span>
-                                            </div>
-                                            <div class="card-body small text-secondary">
-                                                <ul class="mb-0 ps-3">
-                                                    <li class="mb-2"><strong>Non-Binding Guidance:</strong> RIDE (2025)
-                                                        advises against bans, but local control leaves 36 districts with
-                                                        uneven rules.</li>
-                                                    <li class="mb-2"><strong>Surveillance Climate:</strong> 78% of RI
-                                                        educators express misconduct concern; reliance on AI detectors
-                                                        risks false positives.</li>
-                                                    <li><strong>Hidden Use:</strong> Students turn to commercial LLMs in
-                                                        secret without training in prompt refinement or source
-                                                        verification.</li>
-                                                </ul>
-                                            </div>
-                                        </div>
-                                            <div class="card card-editorial">
-                                                <div
-                                                    class="card-header d-flex justify-content-between align-items-center">
-                                                    <span>Grades 13-16: Postsecondary Fluency</span>
-                                                    <span class="badge badge-teal">College</span>
-                                                </div>
-                                                <div class="card-body small text-secondary">
-                                                    <ul class="mb-0 ps-3">
-                                                        <li class="mb-2"><strong>Course-Level Autonomy:</strong> At URI,
-                                                            faculty choose between <em>AI Not Permitted</em>, <em>AI
-                                                                Optional</em>, or <em>AI Required</em> per syllabus.
-                                                        </li>
-                                                        <li class="mb-2"><strong>Granular Self-Disclosure:</strong> URI
-                                                            CYPHER AI Marking (A0-A5) replaces detectors with
-                                                            transparent project-stage reporting.</li>
-                                                        <li><strong>Process Over Product:</strong> Success depends on
-                                                            governance readiness and critical verification, not blanket
-                                                            avoidance (Li &amp; Rong, 2026).</li>
-                                                    </ul>
-                                                </div>
-                                            </div>
-                                        </div>
-                                </section>
+                <!-- Sequential Page Flow -->
+                <div
+                    class="page-flow-nav d-flex flex-column flex-sm-row justify-content-between align-items-stretch align-items-sm-center gap-3 reveal-on-scroll">
+                    <span class="small text-secondary">Step 1 of 7: Project Overview</span>
+                    <a href="research.html" class="btn btn-teal fw-semibold">Next: Research Findings &rarr;</a>
+                </div>
 
-                                <!-- Sequential Page Flow -->
-                                <div
-                                    class="page-flow-nav d-flex flex-column flex-sm-row justify-content-between align-items-stretch align-items-sm-center gap-3 reveal-on-scroll">
-                                    <span class="small text-secondary">Step 1 of 7: Project Overview</span>
-                                    <a href="research.html" class="btn btn-teal fw-semibold">Next: Research Findings
-                                        &rarr;</a>
-                                </div>
-
-            </div>
         </div>
     </main>
 
     <footer class="footer-editorial py-4 mt-auto">
-        <div class="container">
-            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
-                <div>
-                    <div class="fw-bold text-dark">AI Governance in Rhode Island Education (Grades 9-16)</div>
-                    <div class="small">WRT 106, Group 15: Eric Lewis, Kyla Krulewitz, &amp; Samuel Rebuck</div>
-                </div>
-                <div class="d-flex flex-wrap gap-3 small">
-                    <a href="index.html" class="text-secondary text-decoration-none">Overview</a>
-                    <a href="research.html" class="text-secondary text-decoration-none">Findings</a>
-                    <a href="methodology.html" class="text-secondary text-decoration-none">Rubric</a>
-                    <a href="cypher.html" class="text-secondary text-decoration-none">CYPHER</a>
-                    <a href="bibliography.html" class="text-secondary text-decoration-none">Bibliography</a>
-                    <a href="survey.html" class="text-secondary text-decoration-none">Survey</a>
-                    <a href="results.html" class="text-secondary text-decoration-none">Results</a>
-                    <a href="about.html" class="text-secondary text-decoration-none">About Us</a>
+            <div class="container editorial-container">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+                    <div>
+                        <div class="fw-bold text-dark">AI Governance in Rhode Island Education (Grades 9-16)</div>
+                        <div class="small">WRT 106, Group 15: Eric Lewis, Kyla Krulewitz, &amp; Samuel Rebuck</div>
+                    </div>
+                    <div class="d-flex flex-wrap gap-3 small">
+                        <a href="index.html" class="text-secondary text-decoration-none">Overview</a>
+                        <a href="research.html" class="text-secondary text-decoration-none">Findings</a>
+                        <a href="methodology.html" class="text-secondary text-decoration-none">Rubric</a>
+                        <a href="cypher.html" class="text-secondary text-decoration-none">CYPHER</a>
+                        <a href="bibliography.html" class="text-secondary text-decoration-none">Bibliography</a>
+                        <a href="survey.html" class="text-secondary text-decoration-none">Survey</a>
+                        <a href="results.html" class="text-secondary text-decoration-none">Results</a>
+                        <a href="about.html" class="text-secondary text-decoration-none">About Us</a>
+                    </div>
                 </div>
             </div>
-        </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
@@ -235,5 +232,4 @@
         crossorigin="anonymous"></script>
     <script src="assets/js/common.js"></script>
 </body>
-
 </html>
