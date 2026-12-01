@@ -345,7 +345,17 @@ h3,
     border-color: var(--teal-700);
 }
 
-/* Team Avatar Placeholder */
+/* Team Avatar Photo & Placeholder */
+.team-avatar-photo {
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--border-subtle);
+    margin: 0 auto 1.15rem auto;
+    display: block;
+}
+
 .team-avatar-placeholder {
     width: 104px;
     height: 104px;
