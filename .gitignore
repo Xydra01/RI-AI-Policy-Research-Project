@@ -1,0 +1,11 @@
+# Exclude original chat/research PDFs and internal planning documents
+*.pdf
+setup-notes/
+ai_in_ri_education_research_portal.html
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
