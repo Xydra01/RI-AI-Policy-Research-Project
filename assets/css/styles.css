@@ -1,6 +1,6 @@
 /* ==========================================================================
    Rhode Island AI Education Governance Research Portal
-   Palette: Option A — Coastal Slate & Terracotta (Independent Academic Theme)
+   Palette: Option A (Coastal Slate & Terracotta, Independent Academic Theme)
    ========================================================================== */
 
 :root {
@@ -30,7 +30,10 @@ body {
 }
 
 /* Editorial Serif Headings */
-h1, h2, h3, .serif-title {
+h1,
+h2,
+h3,
+.serif-title {
     font-family: Georgia, "Times New Roman", Times, serif;
     color: var(--slate-900);
 }

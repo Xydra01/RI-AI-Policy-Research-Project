@@ -34,7 +34,7 @@ const SURVEY_QUESTIONS = [
             'Daily or almost daily',
             'A few times a week',
             'Occasionally (monthly or less)',
-            'Never — I do not use AI tools in general'
+            'Never (I do not use AI tools in general)'
         ]
     },
     {

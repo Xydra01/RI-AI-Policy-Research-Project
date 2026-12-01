@@ -20,7 +20,7 @@ const ANNOTATED_BIBLIOGRAPHY = [
         citation: 'Freeman, J. (2025, February 26). <em>Student generative AI survey 2025</em> (HEPI Policy Note 61). Higher Education Policy Institute. https://www.hepi.ac.uk/2025/02/26/student-generative-ai-survey-2025/',
         url: 'https://www.hepi.ac.uk/2025/02/26/student-generative-ai-survey-2025/',
         metrics: ['92% Overall Student Use (2025)', '88% Assessment Use', '36% Feel Encouraged by Institution', '18% Admit Direct AI Text'],
-        annotation: 'Freeman’s 2025 national undergraduate survey for the Higher Education Policy Institute (HEPI) tracks how college students’ generative AI adoption jumped from 66% in 2024 to 92% in 2025, with 88% using AI for assessments (up from 53%). Crucially, the data distinguishes learning-oriented usage—such as explaining concepts, summarizing readings, and brainstorming—from direct text generation (admitted by 18%). Despite near-universal student adoption, only 36% of students feel encouraged by their institution to use AI, illustrating a widespread gap between student practice and university guidance.'
+        annotation: 'Freeman’s 2025 national undergraduate survey for the Higher Education Policy Institute (HEPI) tracks how college students’ generative AI adoption jumped from 66% in 2024 to 92% in 2025, with 88% using AI for assessments (up from 53%). Crucially, the data distinguishes learning-oriented usage (such as explaining concepts, summarizing readings, and brainstorming) from direct text generation (admitted by 18%). Despite near-universal student adoption, only 36% of students feel encouraged by their institution to use AI, illustrating a widespread gap between student practice and university guidance.'
     },
     {
         id: 'gaines-2026',
@@ -60,7 +60,7 @@ const ANNOTATED_BIBLIOGRAPHY = [
         citation: 'Nguyen, D., van Es, K., &amp; van Lambalgen, R. (2026). "Sacks of horseshit" or "knowledgeable teaching assistants"? Exploring perceptions of generative AI tools among university students and educators. <em>Digital Culture &amp; Education</em>, 16(2), 119–141.',
         url: '',
         metrics: ['N = 1,981 Institutional Survey', 'Fallacy of Perceived AI Effects', 'Student vs. Educator Perceptions'],
-        annotation: 'Examines polarized perceptions of generative AI among university students and educators (N = 1,981), identifying the "fallacy of perceived AI effects"—where reactive policies fixate on plagiarism and surveillance while overlooking AI’s routine role as an accessible tutoring and reading assistant.'
+        annotation: 'Examines polarized perceptions of generative AI among university students and educators (N = 1,981), identifying the "fallacy of perceived AI effects," where reactive policies fixate on plagiarism and surveillance while overlooking AI’s routine role as an accessible tutoring and reading assistant.'
     },
     {
         id: 'perkins-roe-2024',
