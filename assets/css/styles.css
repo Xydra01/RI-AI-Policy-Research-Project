@@ -437,3 +437,59 @@ h3,
     color: var(--text-muted);
     font-size: 0.9rem;
 }
+
+/* Progressive Disclosure: Collapsible Academic Details */
+.deep-dive-details {
+    background-color: #f8fafc;
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+    padding: 0.65rem 1rem;
+    margin-top: 0.9rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.deep-dive-details summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--teal-700);
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    user-select: none;
+}
+
+.deep-dive-details summary::-webkit-details-marker {
+    display: none;
+}
+
+.deep-dive-details summary::after {
+    content: "+";
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--teal-700);
+    margin-left: 0.75rem;
+}
+
+.deep-dive-details[open] summary::after {
+    content: "-";
+}
+
+.deep-dive-details .deep-dive-body {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border-subtle);
+    line-height: 1.65;
+}
+
+/* Bibliography Plain-English Takeaway */
+.takeaway-callout {
+    background-color: var(--teal-50);
+    border-left: 3px solid var(--teal-700);
+    border-radius: 4px;
+    padding: 0.65rem 0.9rem;
+    margin-bottom: 0.75rem;
+    font-size: 0.92rem;
+    color: var(--slate-900);
+}

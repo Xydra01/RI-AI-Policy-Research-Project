@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Streamlined 6-Question Anonymous In-Class Survey
  * Persists to Google Sheets (via Google Apps Script Web App) when configured,
  * or falls back to local browser storage for offline testing.
@@ -51,7 +51,7 @@ const SURVEY_QUESTIONS = [
     {
         id: 'q5',
         number: 5,
-        title: 'How clear are AI expectations across your current college syllabi (including A0-A5 disclosure)?',
+        title: 'How clear are AI rules across your current college classes (for example, rating how much AI you used from A0 to A5)?',
         options: [
             'Clear and consistent across most of my classes',
             'Varies significantly from professor to professor',
@@ -62,9 +62,9 @@ const SURVEY_QUESTIONS = [
     {
         id: 'q6',
         number: 6,
-        title: 'How have school AI policies or AI detectors affected your learning habits?',
+        title: 'How have school AI rules or AI checkers affected your learning habits?',
         options: [
-            'Clear rules and disclosure (like A0-A5) help me learn more effectively',
+            'Clear rules and open AI reporting (like A0-A5) help me learn better',
             'I worry about false-positive accusations from AI detectors',
             'Unclear or strict bans push students to hide AI use without guidance',
             'Policies have had little or no effect on my learning'

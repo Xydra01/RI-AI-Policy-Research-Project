@@ -75,19 +75,34 @@ function initScrollReveal() {
     const targets = Array.from(document.querySelectorAll(".reveal-on-scroll"));
     if (!targets.length) return;
 
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+
+    // Immediately show elements already in the initial viewport without a fade delay
+    const deferred = [];
+    targets.forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < vh) {
+            el.classList.remove("reveal-on-scroll");
+        } else {
+            deferred.push(el);
+        }
+    });
+
+    if (!deferred.length) return;
+
     const revealVisible = () => {
-        const vh = window.innerHeight || document.documentElement.clientHeight;
-        targets.forEach((el) => {
+        const curVh = window.innerHeight || document.documentElement.clientHeight;
+        deferred.forEach((el) => {
             if (el.classList.contains("is-visible")) return;
             const rect = el.getBoundingClientRect();
-            if (rect.top <= vh + 40) {
+            if (rect.top <= curVh + 40) {
                 el.classList.add("is-visible");
             }
         });
     };
 
     if (!("IntersectionObserver" in window)) {
-        targets.forEach((el) => el.classList.add("is-visible"));
+        deferred.forEach((el) => el.classList.add("is-visible"));
         return;
     }
 
@@ -103,7 +118,7 @@ function initScrollReveal() {
         rootMargin: "0px 0px 40px 0px"
     });
 
-    targets.forEach((el) => observer.observe(el));
+    deferred.forEach((el) => observer.observe(el));
     revealVisible();
     window.addEventListener("scroll", revealVisible, { passive: true });
 }
